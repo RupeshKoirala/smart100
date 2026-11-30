@@ -1,0 +1,96 @@
+# Smart100: working notes
+
+This file is the standard for writing and maintaining the hundred articles. Read it before adding or editing one.
+
+## Who it is for
+
+The reader is a quick, technically trained adult, typically an engineer or founder, who did not grow up in the United States and wants the general knowledge that people around them take for granted. They are widely curious and comfortable with numbers. They did not have American schooling, television or dinner-table politics. The test for including something is: would an educated American be surprised that a smart adult did not know this?
+
+The author has asked that the series leave out psychology, confidence, public speaking, body language and "how to talk to people". Do not add them.
+
+Each article ends by connecting its subject to building or funding companies.
+
+## The standard for an article
+
+- **Length.** About 10,000 words of body text. The build prints the count. Aim for 9,500 to 11,000.
+- **Depth.** Between a newspaper explainer and a textbook chapter. Enough that the reader can follow any conversation on the subject and knows where to go next.
+- **Structure.** 18 to 24 `##` sections. An opening with a concrete scene or fact. Tables and figures wherever structure helps. A closing section "Why this matters if you build or fund companies". Then a `:::takeaways` box.
+- **Boxes.** Use `:::phrase` for vocabulary and idioms, `:::myth` for common mistakes, `:::case` for worked examples, `:::data` for dated facts, `:::compare` for how other countries do it (India, Nepal and Britain are useful anchors), `:::warn` for things that can get the reader into trouble, `:::note` for asides.
+- **Quiz.** Ten questions, four options each, one correct, with an explanation that teaches. Test understanding, not recall of numbers.
+- **Terms.** About 22 to 24, one sentence each. A term may be defined in only one article, since the glossary keeps the first definition it meets. Check for duplicates before adding.
+- **Go deeper.** Six to eight books or sources. Where a subject is contested, list a strong book from each side.
+- **Sources.** Every dated or current fact gets a line under `=== sources`.
+
+## Writing rules
+
+- Plain words, short sentences, active voice. Explain every term the first time it appears, in bold.
+- No em dashes. No filler words such as "genuinely", "honestly", "straightforward". Go easy on "not X, but Y".
+- American spelling.
+- No invented biography or credentials for the author.
+- Examples that are made up must say so.
+- Law, tax, immigration, medicine and money: label as education, not advice.
+
+## Politics, religion, race and other contested ground
+
+Write as a fair-minded explainer.
+
+- State settled facts plainly. Where people disagree about values or policy, give each side's strongest case in terms its own supporters would accept, and do not pick a winner.
+- Describe the parties, politicians and movements with the same tone and the same level of detail.
+- Search before writing anything current: who holds office, election results, court rulings, laws in force, statistics. Write the date into the text ("as of November 2026") and list the source.
+- When a later event changes an earlier article, fix the earlier article in the same commit.
+
+## Process for each article
+
+1. Check `src/syllabus.js` for the title and slug. The source files are named with the three-digit number: `005-a.md`, `005-b.md` and so on. Parts are joined in name order. Five parts of about 2,000 words each is a good rhythm.
+2. Search for every current fact the article will state. Fetch the pages, since search results alone give only titles.
+3. Write the parts. The header (`n`, `title`, `summary`, `updated`, then `---`) goes in the first part only. `=== quiz`, `=== terms`, `=== deeper` and `=== sources` go in the last part only.
+4. Re-read each part against what you know and what you fetched. Fix or soften anything you cannot support.
+5. `node build.js`. Check the word count and that no glossary term is duplicated.
+6. Run the browser test (below) and look at screenshots of any new figure at desktop and phone widths.
+7. Update the status table in `README.md` and the list at the end of this file. Commit and push.
+
+## Figures
+
+Fenced blocks starting with ` ```fig TYPE `. Options are `key: value` lines. Rows are `- a | b | c`.
+
+| Type | Rows | Options |
+|---|---|---|
+| `cards` | `- Title | text` | `title`, `cols` |
+| `steps` | `- Title | text`, numbered | `title`, `cols` |
+| `flow` | `- Title | text`, drawn top to bottom with arrows | `title` |
+| `ladder` | `- Title | text`, narrow at top to wide at bottom | `title`, `top`, `bottom` |
+| `timeline` | `- When | what` | `title` |
+| `stats` | `- Big value | label | note` | |
+| `bars` | `- Label | number | note | key` (the last column highlights the row) | `title`, `prefix`, `unit`, `max`, `caption` |
+| `matrix` | four rows: top left, top right, bottom left, bottom right | `x: left -> right`, `y: bottom -> top` |
+| `funnel` | `- Label | number | note` | |
+| `curve` | `- Series | comma separated values` | `x`, `y`, `xstart`, `xstep`, `ymin`, `ymax`, `yprefix`, `ysuffix` |
+
+Do not start a body line with `===`. Close every `:::` box with `:::` on its own line.
+
+## Checks
+
+```
+node build.js
+python3 -m http.server 8766 --directory dist &
+node tools/smoke.js dist/smart100 http://localhost:8766/smart100/
+```
+
+The test loads every page at desktop and phone widths, looks for console errors, sideways scrolling, broken links and anchors, answers every quiz question, and checks that progress, the saved reading position, the theme and the glossary filter work. It needs Playwright, which is not a project dependency. It must finish with `"problems":0`.
+
+## Commits
+
+Small and descriptive. One commit per article or batch, plus separate commits for changes to the generator or styles. Push to `main`. Vercel redeploys on every push.
+
+## Progress
+
+Published: 1, 2, 3, 4.
+
+Next: 5 The courts and the legal system. 6 Everyday law. 7 Intellectual property. 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
+
+Notes for later articles, promised by earlier ones:
+
+- Article 5 should cover case law and precedent, federal and state court structure, juries, and how to read a case name. Articles 1 to 4 point to it.
+- Article 13 (housing) and article 12 (education) are referred to from article 2.
+- Article 90 (big money) is referred to from article 2 for state pension funds.
+- Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
