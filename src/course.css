@@ -472,6 +472,8 @@ a.is-done .dl-n{background:var(--stage);border-color:var(--stage);color:var(--su
   .play-item summary::after{display:none}
   .matrix{grid-template-columns:minmax(0,1fr)}
   .mx-y{writing-mode:horizontal-tb;transform:none;flex-direction:row-reverse}
+  .mx-y span:first-child::before{content:"Bottom row: "}
+  .mx-y span:last-child::before{content:"Top row: "}
   .mx-x{grid-column:1}
   .mx-cell{min-height:0}
 }

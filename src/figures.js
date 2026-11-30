@@ -33,7 +33,7 @@ T.ladder = o => {
 };
 T.matrix = o => {
   const x = String(o.x || '').split('->').map(s => s.trim()), y = String(o.y || '').split('->').map(s => s.trim());
-  return wrap('matrix', o, '<div class="matrix"><div class="mx-y"><span>' + esc(y[1] || '') + '</span><span>' + esc(y[0] || '') + '</span></div><div class="mx-cells">' + o.rows.slice(0, 4).map((r, i) => '<div class="mx-cell q' + (i + 1) + (r[2] ? ' is-key' : '') + '"><b>' + md(r[0]) + '</b><span>' + md(r[1] || '') + '</span></div>').join('') + '</div><div class="mx-x"><span>' + esc(x[0] || '') + '</span><span>' + esc(x[1] || '') + '</span></div></div>');
+  return wrap('matrix', o, '<div class="matrix"><div class="mx-y"><span>' + esc(y[0] || '') + '</span><span>' + esc(y[1] || '') + '</span></div><div class="mx-cells">' + o.rows.slice(0, 4).map((r, i) => '<div class="mx-cell q' + (i + 1) + (r[2] ? ' is-key' : '') + '"><b>' + md(r[0]) + '</b><span>' + md(r[1] || '') + '</span></div>').join('') + '</div><div class="mx-x"><span>' + esc(x[0] || '') + '</span><span>' + esc(x[1] || '') + '</span></div></div>');
 };
 T.funnel = o => {
   const vals = o.rows.map(r => num(r[1])), top = vals[0] || 1;
