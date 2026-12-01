@@ -122,13 +122,14 @@ function head(title, desc) {
 function topbar(active) {
   const links = [['index.html', 'All 100', 'home'], ['glossary.html', 'Glossary', 'glossary'], ['about.html', 'About', 'about']];
   return '<a class="skip" href="#content">Skip to content</a>\n<div class="read-bar" id="readBar" aria-hidden="true"></div>\n<header class="top"><div class="top-in">' +
+    '<a class="home-link" href="' + SITE.authorUrl + '/">rupeshkoirala.com</a>' +
     '<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">' + mark() + '</span><span class="brand-text"><b>' + SITE.name + '</b><small>by ' + SITE.author + '</small></span></a>' +
     '<nav class="top-nav" aria-label="Site">' + links.map(l => '<a href="' + l[0] + '"' + (active === l[2] ? ' aria-current="page"' : '') + '>' + l[1] + '</a>').join('') + '</nav>' +
     '<div class="top-tools"><a class="pill" id="topProgress" href="index.html#map" title="Articles you have read">0 / ' + docs.length + '</a><button class="icon-btn" id="themeBtn" type="button" aria-label="Switch between light and dark theme">' + fig.icon('theme') + '</button><button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="rail" aria-label="Open the menu">' + fig.icon('menu') + '</button></div>' +
     '</div></header>\n';
 }
 function rail(cur) {
-  let h = '<aside class="rail" id="rail" aria-label="Contents"><div class="rail-in">';
+  let h = '<aside class="rail" id="rail" aria-label="Contents"><div class="rail-in"><a class="rail-home" href="' + SITE.authorUrl + '/">Back to rupeshkoirala.com</a>';
   h += '<nav class="rail-site">' + [['index.html', 'All 100'], ['glossary.html', 'Glossary'], ['about.html', 'About']].map(l => '<a href="' + l[0] + '">' + l[1] + '</a>').join('') + '</nav>';
   if (cur && cur.toc.length) h += '<nav class="rail-toc" aria-label="In this article"><p class="rail-part">In this article</p>' + cur.toc.map(t => '<a class="toc-link" href="#' + t.id + '">' + esc(t.text) + '</a>').join('') + '<a class="toc-link" href="#quiz">Quiz</a></nav>';
   h += '<p class="rail-part">The hundred</p>';
@@ -144,7 +145,7 @@ function rail(cur) {
   return h + '</div></aside>\n';
 }
 function footer() {
-  return '<footer class="foot"><div class="foot-in"><p><b>' + SITE.name + '</b> is a project by <a href="' + SITE.authorUrl + '">' + SITE.author + '</a>. &copy; ' + SITE.year + '.</p><p class="small">For education. Nothing here is legal, medical, tax or investment advice. What you have read and your quiz answers are stored in this browser and are never sent anywhere.</p></div></footer>\n';
+  return '<footer class="foot"><div class="foot-in"><p><b>' + SITE.name + '</b> is a project by <a href="' + SITE.authorUrl + '">' + SITE.author + '</a>. &copy; ' + SITE.year + '. More at <a href="' + SITE.authorUrl + '/">rupeshkoirala.com</a>.</p><p class="small">For education. Nothing here is legal, medical, tax or investment advice. What you have read and your quiz answers are stored in this browser and are never sent anywhere.</p></div></footer>\n';
 }
 function page(o) {
   return head(o.title, o.desc) + '<body data-page="' + o.kind + '"' + (o.n ? ' data-art="' + o.n + '"' : '') + ' class="' + (o.cls || '') + '">\n' + topbar(o.active) + '<div class="shell">\n' + rail(o.doc || null) + '<main class="main" id="content">\n' + o.html + '\n</main>\n</div>\n' + footer() + (o.json ? '<script type="application/json" id="pageData">' + JSON.stringify(o.json).replace(/</g, '\\u003c') + '</script>\n' : '') + '<script src="assets/data.js"></script>\n<script src="assets/app.js"></script>\n</body>\n</html>\n';
