@@ -84,13 +84,14 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1, 2, 3, 4.
+Published: 1, 2, 3, 4, 5.
 
-Next: 5 The courts and the legal system. 6 Everyday law. 7 Intellectual property. 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
+Next: 6 Everyday law. 7 Intellectual property. 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
-- Article 5 should cover case law and precedent, federal and state court structure, juries, and how to read a case name. Articles 1 to 4 point to it.
+- Article 5 is written. It promises that article 6 (everyday law) returns to the argument over lawsuits and tort reform, that article 9 covers immigration courts and the immigration system, and that article 10 (the culture wars) sets out each side on abortion, guns, race in admissions and similar questions.
+- Facts in article 5 that will need refreshing: the count of judges appointed (new Senate in January 2027), the Supreme Court's approval rating, emergency docket figures each October, executions and prison numbers each year, and adoption of the new bar exam.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
