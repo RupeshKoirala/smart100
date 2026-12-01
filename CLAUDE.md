@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1, 2, 3, 4, 5, 6, 7.
+Published: 1, 2, 3, 4, 5, 6, 7, 8.
 
-Next: 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
+Next: 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -96,6 +96,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 6 that will need refreshing: the DEA decision on moving recreational marijuana to Schedule III and the count of legal states, AAUP v. Rubio in the First Circuit, the Tesla Autopilot appeal, whether any court rules that AI output is a product, the yearly nuclear-verdict count, border device searches each October, the status of the CFPB, and new state laws on lawsuits and litigation funding.
 - Article 7 is written. It promises that article 81 (pharma and biotech) returns to drug patents and India's rules, and that article 87 (media and entertainment) explains how money flows in music.
 - Facts in article 7 that will need refreshing: the AI training cases (New York Times v. OpenAI, any appeals ruling on a generative model, Kadrey v. Meta), the Patent Office's rules on challenges to patents, yearly patent counts each January (IFI Claims) and November (WIPO), the Public Domain Day examples each January, and the CRISPR patent dispute.
+- Article 8 is written. It promises that article 83 (semiconductors) covers export controls on chips, and it points to Backstory for Rockefeller and Standard Oil.
+- Facts in article 8 that will need refreshing: the Google search appeal in the D.C. Circuit, the FTC's appeal against Meta, the Amazon trial (February 2027), the Apple case, the yearly merger filing threshold each January, the count of state privacy laws, the children's online safety bills in Congress, appeals of the March 2026 social media verdict, state AI laws and any federal override, the EU AI Act dates, and the Paramount and Warner Bros. Discovery deal.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
