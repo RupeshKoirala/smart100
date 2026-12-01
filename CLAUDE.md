@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1, 2, 3, 4, 5, 6, 7, 8.
+Published: 1, 2, 3, 4, 5, 6, 7, 8, 9.
 
-Next: 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
+Next: 10 The culture wars. Then tracks 2 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -98,6 +98,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 7 that will need refreshing: the AI training cases (New York Times v. OpenAI, any appeals ruling on a generative model, Kadrey v. Meta), the Patent Office's rules on challenges to patents, yearly patent counts each January (IFI Claims) and November (WIPO), the Public Domain Day examples each January, and the CRISPR patent dispute.
 - Article 8 is written. It promises that article 83 (semiconductors) covers export controls on chips, and it points to Backstory for Rockefeller and Standard Oil.
 - Facts in article 8 that will need refreshing: the Google search appeal in the D.C. Circuit, the FTC's appeal against Meta, the Amazon trial (February 2027), the Apple case, the yearly merger filing threshold each January, the count of state privacy laws, the children's online safety bills in Congress, appeals of the March 2026 social media verdict, state AI laws and any federal override, the EU AI Act dates, and the Paramount and Warner Bros. Discovery deal.
+- Article 9 is written. It promises that article 15 (tax) explains worldwide taxation of residents and citizens.
+- Facts in article 9 that will need refreshing, most of them every few months: the Visa Bulletin dates, the $100,000 H-1B fee appeals, the H-1B lottery each March, the student rule and Open Doors each November, the diversity lottery suspension, the travel bans and the 75-country pause, the gold card, temporary protected status, the refugee ceiling each October, enforcement and border figures each October and November, Gallup each July, and whatever the new Congress does from January 2027. The author was born in Nepal, so keep the Nepal details current.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
