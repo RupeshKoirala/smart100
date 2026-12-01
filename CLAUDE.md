@@ -84,14 +84,16 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1, 2, 3, 4, 5.
+Published: 1, 2, 3, 4, 5, 6.
 
-Next: 6 Everyday law. 7 Intellectual property. 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
+Next: 7 Intellectual property. 8 Antitrust, privacy and the regulation of technology. 9 Immigration as a system. 10 The culture wars. Then tracks 2 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
 - Article 5 is written. It promises that article 6 (everyday law) returns to the argument over lawsuits and tort reform, that article 9 covers immigration courts and the immigration system, and that article 10 (the culture wars) sets out each side on abortion, guns, race in admissions and similar questions.
 - Facts in article 5 that will need refreshing: the count of judges appointed (new Senate in January 2027), the Supreme Court's approval rating, emergency docket figures each October, executions and prison numbers each year, and adoption of the new bar exam.
+- Article 6 is written. It promises that article 8 (regulation of technology) covers Section 230 and the argument over it, that article 9 (immigration) covers speech-based visa revocations, social media screening and immigration enforcement at the door, that article 13 (housing) covers zoning and both sides on rent control, that article 14 (work) covers employment law and non-competes in full, and that article 16 (paperwork of adult life) covers choosing insurance, and wills and inheritance.
+- Facts in article 6 that will need refreshing: the DEA decision on moving recreational marijuana to Schedule III and the count of legal states, AAUP v. Rubio in the First Circuit, the Tesla Autopilot appeal, whether any court rules that AI output is a product, the yearly nuclear-verdict count, border device searches each October, the status of the CFPB, and new state laws on lawsuits and litigation funding.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
