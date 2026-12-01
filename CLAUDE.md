@@ -16,7 +16,7 @@ Each article ends by connecting its subject to building or funding companies.
 - **Depth.** Between a newspaper explainer and a textbook chapter. Enough that the reader can follow any conversation on the subject and knows where to go next.
 - **Structure.** 18 to 24 `##` sections. An opening with a concrete scene or fact. Tables and figures wherever structure helps. A closing section "Why this matters if you build or fund companies". Then a `:::takeaways` box.
 - **Boxes.** Use `:::phrase` for vocabulary and idioms, `:::myth` for common mistakes, `:::case` for worked examples, `:::data` for dated facts, `:::compare` for how other countries do it (India, Nepal and Britain are useful anchors), `:::warn` for things that can get the reader into trouble, `:::note` for asides.
-- **Quiz.** Ten questions, four options each, one correct, with an explanation that teaches. Test understanding, not recall of numbers.
+- **Quiz.** Ten questions, four options each, one correct, with an explanation that teaches. Test understanding, not recall of numbers. The build moves the correct answer so that it is spread evenly across the positions, so write the options in any order and never refer to another option by its position ("both of the above").
 - **Terms.** About 22 to 24, one sentence each. A term may be defined in only one article, since the glossary keeps the first definition it meets. Check for duplicates before adding.
 - **Go deeper.** Six to eight books or sources. Where a subject is contested, list a strong book from each side.
 - **Sources.** Every dated or current fact gets a line under `=== sources`.

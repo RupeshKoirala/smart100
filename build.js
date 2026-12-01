@@ -65,6 +65,16 @@ function renderBody(md) {
 }
 const countWords = md => md.replace(/```fig[\s\S]*?```/g, m => m.replace(/^(```.*|\w+:)/gm, ' ')).replace(/[#*_>`|:\-\[\]()]/g, ' ').split(/\s+/).filter(Boolean).length;
 
+/* Authors tend to put the right answer third. Spread it evenly across the positions, in an order fixed per article,
+   keeping the wrong options in the order they were written. */
+function spreadAnswers(quiz, seed) {
+  let s = Math.imul(seed + 1, 2654435761) >>> 0;
+  const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const slots = quiz.map((q, i) => i % 4);
+  for (let i = slots.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)), t = slots[i]; slots[i] = slots[j]; slots[j] = t; }
+  quiz.forEach((q, i) => { const right = q.o[q.a], rest = q.o.filter((_, k) => k !== q.a), at = Math.min(slots[i], rest.length); rest.splice(at, 0, right); q.o = rest; q.a = at; });
+}
+
 /* ---------- Load content ---------- */
 const groups = {};
 fs.readdirSync(path.join(SRC, 'articles')).filter(f => /^\d{3}(-[a-z0-9]+)?\.md$/.test(f)).sort().forEach(f => { (groups[f.slice(0, 3)] = groups[f.slice(0, 3)] || []).push(f); });
@@ -75,6 +85,7 @@ const docs = Object.keys(groups).sort().map(key => {
   if (n !== parseInt(key, 10)) throw new Error('Article ' + key + ' has n: ' + d.meta.n);
   if (d.quiz.length < 8) throw new Error('Article ' + key + ' needs at least 8 quiz questions, has ' + d.quiz.length);
   d.quiz.forEach((q, i) => { if (q.a < 0 || q.o.length < 3 || !q.why) throw new Error('Article ' + key + ': quiz question ' + (i + 1) + ' needs options, one * answer and a ! explanation'); });
+  spreadAnswers(d.quiz, n);
   const words = countWords(d.body), rendered = renderBody(d.body);
   return Object.assign(d, entry, { title: d.meta.title || entry.title, summary: d.meta.summary || '', updated: d.meta.updated || '', words, min: Math.max(1, Math.round(words / WPM)), html: rendered.html, toc: rendered.toc, trackObj: TRACKS[entry.track - 1] });
 });
