@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+Published: 1 to 10 (track 1 complete).
 
-Next: 10 The culture wars. Then tracks 2 to 10 in order.
+Next: track 2, The systems you live inside. 11 The American healthcare system. 12 The education system and the elite colleges. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -99,7 +99,9 @@ Notes for later articles, promised by earlier ones:
 - Article 8 is written. It promises that article 83 (semiconductors) covers export controls on chips, and it points to Backstory for Rockefeller and Standard Oil.
 - Facts in article 8 that will need refreshing: the Google search appeal in the D.C. Circuit, the FTC's appeal against Meta, the Amazon trial (February 2027), the Apple case, the yearly merger filing threshold each January, the count of state privacy laws, the children's online safety bills in Congress, appeals of the March 2026 social media verdict, state AI laws and any federal override, the EU AI Act dates, and the Paramount and Warner Bros. Discovery deal.
 - Article 9 is written. It promises that article 15 (tax) explains worldwide taxation of residents and citizens.
-- Facts in article 9 that will need refreshing, most of them every few months: the Visa Bulletin dates, the $100,000 H-1B fee appeals, the H-1B lottery each March, the student rule and Open Doors each November, the diversity lottery suspension, the travel bans and the 75-country pause, the gold card, temporary protected status, the refugee ceiling each October, enforcement and border figures each October and November, Gallup each July, and whatever the new Congress does from January 2027. The author was born in Nepal, so keep the Nepal details current.
+- Facts in article 9 that will need refreshing, most of them every few months: the Visa Bulletin dates, the $100,000 H-1B fee appeals, the H-1B lottery each March, the student rule and Open Doors each November, the diversity lottery suspension, the travel bans and the 75-country pause, the gold card, temporary protected status, the refugee ceiling each October, enforcement and border figures each October and November, Gallup each July, and whatever the new Congress does from January 2027. The author came to the United States from Nepal, so keep the Nepal details current.
+- Article 10 is written. It promises that article 19 (religion) covers American religion and article 24 (race and civil rights) the history. Keep its rule in later articles: each side's case in its own terms, sides named as they name themselves, and vary which comes first.
+- Facts in article 10 that will need refreshing: abortion law by state and ballot measures each November, Gallup's May surveys on abortion and same-sex marriage, the Supreme Court's pending case on bans of semiautomatic rifles, gun deaths each July, college enrollment by race each October, the Ten Commandments cases, FBI crime figures each August, and state counts for laws on transgender questions.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
