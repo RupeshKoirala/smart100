@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 10 (track 1 complete).
+Published: 1 to 11.
 
-Next: track 2, The systems you live inside. 11 The American healthcare system. 12 The education system and the elite colleges. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 12 The education system and the elite colleges. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -102,6 +102,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 9 that will need refreshing, most of them every few months: the Visa Bulletin dates, the $100,000 H-1B fee appeals, the H-1B lottery each March, the student rule and Open Doors each November, the diversity lottery suspension, the travel bans and the 75-country pause, the gold card, temporary protected status, the refugee ceiling each October, enforcement and border figures each October and November, Gallup each July, and whatever the new Congress does from January 2027. The author came to the United States from Nepal, so keep the Nepal details current.
 - Article 10 is written. It promises that article 19 (religion) covers American religion and article 24 (race and civil rights) the history. Keep its rule in later articles: each side's case in its own terms, sides named as they name themselves, and vary which comes first.
 - Facts in article 10 that will need refreshing: abortion law by state and ballot measures each November, Gallup's May surveys on abortion and same-sex marriage, the Supreme Court's pending case on bans of semiautomatic rifles, gun deaths each July, college enrollment by race each October, the Ten Commandments cases, FBI crime figures each August, and state counts for laws on transgender questions.
+- Article 11 is written. It promises that article 81 (pharma and biotech) explains how drugs are developed, approved and priced, and that article 68 (public health) covers epidemics and the evidence on vaccines. Article 82 (healthcare as a business) should build on it and not repeat it.
+- Facts in article 11 that will need refreshing: national health spending each January, Census coverage figures each September, the KFF employer survey each October, marketplace enrollment and premiums each winter, the Medicare trustees' report each June, the Medicaid work requirement from January 2027, Medicare's negotiated drug prices, the vaccine schedule and measles counts, and who runs the health department.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
