@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 11.
+Published: 1 to 12.
 
-Next: track 2, The systems you live inside. 12 The education system and the elite colleges. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -104,6 +104,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 10 that will need refreshing: abortion law by state and ballot measures each November, Gallup's May surveys on abortion and same-sex marriage, the Supreme Court's pending case on bans of semiautomatic rifles, gun deaths each July, college enrollment by race each October, the Ten Commandments cases, FBI crime figures each August, and state counts for laws on transgender questions.
 - Article 11 is written. It promises that article 81 (pharma and biotech) explains how drugs are developed, approved and priced, and that article 68 (public health) covers epidemics and the evidence on vaccines. Article 82 (healthcare as a business) should build on it and not repeat it.
 - Facts in article 11 that will need refreshing: national health spending each January, Census coverage figures each September, the KFF employer survey each October, marketplace enrollment and premiums each winter, the Medicare trustees' report each June, the Medicaid work requirement from January 2027, Medicare's negotiated drug prices, the vaccine schedule and measles counts, and who runs the health department.
+- Article 12 is written. It promises that article 24 (race and civil rights) tells the story of school desegregation and that article 90 (big money) explains how endowments invest. It leans on articles 9, 10 and 11 for foreign students, race in admissions and the path to becoming a doctor.
+- Facts in article 12 that will need refreshing: College Board prices each November, Clearinghouse enrollment each October and January, admission rates each spring, Gallup on confidence in higher education each July, NAEP results (next in 2027), the student loan rules and default counts, the Education Department's status, the federal scholarship tax credit from 2027 and the count of states taking part, Harvard's case and any settlement, endowment sizes each autumn, and which colleges require tests.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
