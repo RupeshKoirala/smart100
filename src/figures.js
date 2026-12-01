@@ -60,7 +60,7 @@ T.curve = o => {
   let s = '<div class="svg-scroll"><svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc((o.title || 'Chart') + '. ' + series.map(a => a.name + ': from ' + a.ys[0] + ' to ' + a.ys[a.ys.length - 1]).join('; ')) + '">';
   for (let g = 0; g <= 4; g++) { const v = ymin + (ymax - ymin) * g / 4, y = Y(v); s += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '"/><text class="tick" x="' + (L - 8) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end">' + esc(pre + yfmt(v) + suf) + '</text>'; }
   const every = Math.ceil(n / 7);
-  for (let i = 0; i < n; i += every) s += '<text class="tick" x="' + X(i).toFixed(1) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + fmt(x0 + i * xs) + '</text>';
+  for (let i = 0; i < n; i += every) s += '<text class="tick" x="' + X(i).toFixed(1) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + (o.xplain ? String(+(x0 + i * xs).toFixed(2)) : fmt(x0 + i * xs)) + '</text>';
   s += '<line class="axis" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(ymin) + '" y2="' + Y(ymin) + '"/>';
   if (o.x) s += '<text class="axis-label" x="' + ((L + W - R) / 2) + '" y="' + (H - 6) + '" text-anchor="middle">' + esc(o.x) + '</text>';
   if (o.y) s += '<text class="axis-label" x="' + L + '" y="12" text-anchor="start">' + esc(o.y) + '</text>';

@@ -64,7 +64,7 @@ Fenced blocks starting with ` ```fig TYPE `. Options are `key: value` lines. Row
 | `bars` | `- Label | number | note | key` (the last column highlights the row) | `title`, `prefix`, `unit`, `max`, `caption` |
 | `matrix` | four rows: top left, top right, bottom left, bottom right | `x: left -> right`, `y: bottom -> top` |
 | `funnel` | `- Label | number | note` | |
-| `curve` | `- Series | comma separated values` | `x`, `y`, `xstart`, `xstep`, `ymin`, `ymax`, `yprefix`, `ysuffix` |
+| `curve` | `- Series | comma separated values` | `x`, `y`, `xstart`, `xstep`, `ymin`, `ymax`, `yprefix`, `ysuffix`, `xplain: yes` when the horizontal axis is years |
 
 Do not start a body line with `===`. Close every `:::` box with `:::` on its own line.
 
