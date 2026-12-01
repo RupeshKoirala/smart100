@@ -66,7 +66,7 @@ Fenced blocks starting with ` ```fig TYPE `. Options are `key: value` lines. Row
 | `funnel` | `- Label | number | note` | |
 | `curve` | `- Series | comma separated values` | `x`, `y`, `xstart`, `xstep`, `ymin`, `ymax`, `yprefix`, `ysuffix`, `xplain: yes` when the horizontal axis is years |
 
-Do not start a body line with `===`. Close every `:::` box with `:::` on its own line.
+Do not start a body line with `===`. Do not start a `##` heading with a digit, since the browser test cannot select an anchor whose id begins with one. Close every `:::` box with `:::` on its own line.
 
 ## Checks
 
@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 12.
+Published: 1 to 13.
 
-Next: track 2, The systems you live inside. 13 Housing, zoning and why cities are expensive. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 14 Work in America. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -106,6 +106,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 11 that will need refreshing: national health spending each January, Census coverage figures each September, the KFF employer survey each October, marketplace enrollment and premiums each winter, the Medicare trustees' report each June, the Medicaid work requirement from January 2027, Medicare's negotiated drug prices, the vaccine schedule and measles counts, and who runs the health department.
 - Article 12 is written. It promises that article 24 (race and civil rights) tells the story of school desegregation and that article 90 (big money) explains how endowments invest. It leans on articles 9, 10 and 11 for foreign students, race in admissions and the path to becoming a doctor.
 - Facts in article 12 that will need refreshing: College Board prices each November, Clearinghouse enrollment each October and January, admission rates each spring, Gallup on confidence in higher education each July, NAEP results (next in 2027), the student loan rules and default counts, the Education Department's status, the federal scholarship tax credit from 2027 and the count of states taking part, Harvard's case and any settlement, endowment sizes each autumn, and which colleges require tests.
+- Article 13 is written. It promises that article 16 (paperwork of adult life) explains how the credit score is built and that article 24 (race and civil rights) takes up the history of housing segregation. It points to Backstory 29 for the crash of 2008.
+- Facts in article 13 that will need refreshing: the median home price, sales pace and mortgage rate each month (NAR), the homeownership rate each quarter, the NAR buyer profile each November, the Harvard housing report each June, rents (Apartment List), state zoning laws each session (Pew's yearly roundup), how the 2026 ROAD to Housing Act is carried out and the investor ban, Fannie Mae and Freddie Mac's status, rent control laws and New York's rent board, the homelessness count (published each spring) and federal policy on Housing First, property tax measures, and insurance premiums.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
