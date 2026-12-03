@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 15.
+Published: 1 to 16.
 
-Next: track 2, The systems you live inside. 16 The paperwork of adult life. Then 17 to 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 17 Class in America. Then 18 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -112,6 +112,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 14 that will need refreshing: the monthly jobs report, union membership each January (BLS), state minimum wages each January, non-compete laws (Washington's ban takes effect June 30, 2027), the labor board's membership and rulings after Trump v. Slaughter, the EEOC's actions on diversity programs, the overtime salary threshold, the tips and overtime deductions (they end after 2028), the count of states with paid leave and pay-range laws, remote work shares, and the first contracts at Starbucks and Amazon.
 - Article 15 is written. It promises that article 16 (paperwork of adult life) explains how the Social Security benefit is earned and covers retirement accounts, and that a later article on trade takes up tariffs. It points to Zero to Unicorn for QSBS, the 83(b) election and options.
 - Facts in article 15 that will need refreshing: brackets, the standard deduction and other thresholds each November (IRS), federal receipts, deficit and debt each November (CBO), the IRS's staffing and filing-season figures each spring, tariff refunds and new tariffs after the February 2026 ruling, the remittance tax rules once final, the Social Security trustees' date each June, the temporary deductions that end after 2028, the SALT cap that reverts in 2030, state income tax changes, and FBAR penalty amounts each January.
+- Article 16 is written. It makes no new promises. Article 84 (insurance) and article 83 (Wall Street) should build on it and not repeat it.
+- Facts in article 16 that will need refreshing: the average FICO score (FICO reports each spring and autumn), household debt each quarter (New York Fed), average card rates and the fate of the 10 percent cap, car insurance prices, 401(k) and IRA limits each November, the Social Security adjustment each October and the trust fund date each June, medical debt on credit reports, and whether a totalization agreement with India is signed.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
