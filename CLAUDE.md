@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 14.
+Published: 1 to 15.
 
-Next: track 2, The systems you live inside. 15 The tax system. Then 16 to 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 16 The paperwork of adult life. Then 17 to 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -110,6 +110,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 13 that will need refreshing: the median home price, sales pace and mortgage rate each month (NAR), the homeownership rate each quarter, the NAR buyer profile each November, the Harvard housing report each June, rents (Apartment List), state zoning laws each session (Pew's yearly roundup), how the 2026 ROAD to Housing Act is carried out and the investor ban, Fannie Mae and Freddie Mac's status, rent control laws and New York's rent board, the homelessness count (published each spring) and federal policy on Housing First, property tax measures, and insurance premiums.
 - Article 14 is written. It promises that article 16 (paperwork of adult life) covers the 401(k) and similar accounts, and it points to Zero to Unicorn for option plans and vesting.
 - Facts in article 14 that will need refreshing: the monthly jobs report, union membership each January (BLS), state minimum wages each January, non-compete laws (Washington's ban takes effect June 30, 2027), the labor board's membership and rulings after Trump v. Slaughter, the EEOC's actions on diversity programs, the overtime salary threshold, the tips and overtime deductions (they end after 2028), the count of states with paid leave and pay-range laws, remote work shares, and the first contracts at Starbucks and Amazon.
+- Article 15 is written. It promises that article 16 (paperwork of adult life) explains how the Social Security benefit is earned and covers retirement accounts, and that a later article on trade takes up tariffs. It points to Zero to Unicorn for QSBS, the 83(b) election and options.
+- Facts in article 15 that will need refreshing: brackets, the standard deduction and other thresholds each November (IRS), federal receipts, deficit and debt each November (CBO), the IRS's staffing and filing-season figures each spring, tariff refunds and new tariffs after the February 2026 ruling, the remittance tax rules once final, the Social Security trustees' date each June, the temporary deductions that end after 2028, the SALT cap that reverts in 2030, state income tax changes, and FBAR penalty amounts each January.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
