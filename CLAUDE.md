@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 17.
+Published: 1 to 18.
 
-Next: track 2, The systems you live inside. 18 The media landscape. Then 19 and 20, and tracks 3 to 10 in order.
+Next: track 2, The systems you live inside. 19 Religion in America. Then 20, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -116,6 +116,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 16 that will need refreshing: the average FICO score (FICO reports each spring and autumn), household debt each quarter (New York Fed), average card rates and the fate of the 10 percent cap, car insurance prices, 401(k) and IRA limits each November, the Social Security adjustment each October and the trust fund date each June, medical debt on credit reports, and whether a totalization agreement with India is signed.
 - Article 17 is written. It promises that article 24 (race and civil rights) treats slavery's legacy, that article 30 covers the vocabulary of business leisure, and that article 90 (big money) describes family offices.
 - Facts in article 17 that will need refreshing: Census income and poverty each September, the Federal Reserve's wealth shares each quarter, the Forbes 400 each September, Pew's surveys of class identity, the Fed's yearly survey on the $400 expense each May, and any change to the accredited investor rule.
+- Article 18 is written. It makes no new promises. Article 87 (media, entertainment and gaming) should treat the business of studios, streaming, music and games and not repeat the news landscape.
+- Facts in article 18 that will need refreshing, many of them within months: the ownership table (Paramount Skydance and CNN, Versant, any sale of the Washington Post or other titles), Gallup's trust figures each September, Pew's news platform survey each autumn, cable ratings each quarter, the Northwestern local news count each October, New York Times subscribers each quarter, the president's lawsuits against news organizations, the broadcasting regulator's actions, public media a second year after the cut, the press freedom index each May, and AI licensing deals and lawsuits.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
