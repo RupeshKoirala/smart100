@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 19.
+Published: 1 to 20. Tracks 1 and 2 are complete.
 
-Next: track 2, The systems you live inside. 20 American regions, states and cities. Then track 3 (21 to 30), and tracks 3 to 10 in order.
+Next: track 3, American history and culture. 21 to 23 are one-hour surveys that point to Backstory for depth. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -120,6 +120,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 18 that will need refreshing, many of them within months: the ownership table (Paramount Skydance and CNN, Versant, any sale of the Washington Post or other titles), Gallup's trust figures each September, Pew's news platform survey each autumn, cable ratings each quarter, the Northwestern local news count each October, New York Times subscribers each quarter, the president's lawsuits against news organizations, the broadcasting regulator's actions, public media a second year after the cut, the press freedom index each May, and AI licensing deals and lawsuits.
 - Article 19 is written. It points to Home Field for the holidays. Article 60 (the Western canon) should build on its Bible sections and not repeat them, and article 28 (idioms) should not repeat its list of biblical phrases.
 - Facts in article 19 that will need refreshing: Pew's religion surveys (the yearly update each autumn and the next Religious Landscape Study), the Supreme Court's pending cases on the Ten Commandments in classrooms, religious preschools and religious charter schools, final 2026 exit polls by religion, and the count and politics of American Catholics under Pope Leo XIV.
+- Article 20 is written. It promises that later articles on history and on race describe segregation and the removal of Native peoples (21 to 24).
+- Facts in article 20 that will need refreshing: Census population estimates for states each December or January, for metropolitan areas each March and for cities each May, forecasts of the 2030 apportionment, the venture capital shares by region each January, the status of Washington and Puerto Rico, and the Colorado River negotiations.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
