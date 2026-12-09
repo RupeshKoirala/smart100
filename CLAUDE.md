@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 23. Tracks 1 and 2 are complete.
+Published: 1 to 24. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
+Next: track 3, American history and culture. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. 28 (idioms) should not repeat article 19's biblical phrases or article 24's movement phrases. Then tracks 4 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -128,6 +128,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 22 that will need refreshing: living Second World War veterans (VA projection each year) and the Juneteenth holiday's status.
 - Article 23 is written. It runs to December 2026 and promises that article 24 tells the civil rights movement in full, that article 88 tells Silicon Valley's history from Fairchild, and that later articles on China and the world since 1991 take up American decline. It points to Backstory for Korea, Vietnam, Iraq and Afghanistan, the space race, the presidents, the decades, oil and manias.
 - Facts in article 23 that will need refreshing: the Iran war and the Strait of Hormuz, the new Congress from January 2027 and its leaders, the president's approval rating, any further impeachment or major Supreme Court rulings on executive power, and the AI boom.
+- Article 24 is written. It keeps its promises to articles 12, 13, 17 and 20 and makes none of its own. It defines Section 1981, disparate impact, preclearance and colorblindness; later articles on venture and law should point back rather than redefine them.
+- Facts in article 24 that will need refreshing: redistricting after Louisiana v. Callais before 2028, Pew's wealth figures (next Survey of Consumer Finances in 2028), Census income each September, Mapping Police Violence each winter, Black founders' venture share each January, California's reparations bureau and local commissions, executive orders and suits on DEI and disparate impact, and intermarriage figures.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
