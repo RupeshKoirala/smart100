@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 31. Tracks 1, 2 and 3 are complete.
+Published: 1 to 32. Tracks 1, 2 and 3 are complete.
 
-Next: track 4 (32 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 4 (33 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -144,6 +144,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 30 that will need refreshing: NGF golf participation each spring, Gallup's drinking survey each August, Epic and Ikon prices each spring, the WSOP each summer, LIV and PGA Tour talks, tariffs on American whiskey, and the craft brewery count.
 - Article 31 is written. It promises that article 32 covers the Byzantine fall of 1453, the Inca and Aztecs, and Indian numerals reaching Europe; that article 40 covers Greek astronomy and science; that article 42 returns to the Thucydides trap; and that article 77 discusses the Bronze Age collapse as a supply chain case.
 - Facts in article 31 that will need refreshing: the Parthenon Marbles talks, the Vesuvius Challenge, and other repatriation cases.
+- Article 32 is written. It promises that article 33 begins with Gutenberg's consequences, the Medici's Renaissance and the voyages after 1492; that article 34 takes up the Needham question; that article 44 covers the Rus and Ukraine dispute; and that articles 68 and 77 return to plague and networks.
+- Facts in article 32 that will need refreshing: few. Notre-Dame visitor numbers and the Hagia Sophia's status.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
