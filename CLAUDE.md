@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 32. Tracks 1, 2 and 3 are complete.
+Published: 1 to 34. Tracks 1, 2 and 3 are complete.
 
-Next: track 4 (33 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 4 (35 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -146,6 +146,10 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 31 that will need refreshing: the Parthenon Marbles talks, the Vesuvius Challenge, and other repatriation cases.
 - Article 32 is written. It promises that article 33 begins with Gutenberg's consequences, the Medici's Renaissance and the voyages after 1492; that article 34 takes up the Needham question; that article 44 covers the Rus and Ukraine dispute; and that articles 68 and 77 return to plague and networks.
 - Facts in article 32 that will need refreshing: few. Notre-Dame visitor numbers and the Hagia Sophia's status.
+- Article 33 is written. It keeps article 32's promises on Gutenberg, the Medici and the voyages, and points article 34 to the Needham question. It defines Renaissance, Reformation, Enlightenment, Social contract and Mercantilism.
+- Facts in article 33 that will need refreshing: the Louvre's visitor numbers and its renovation (new entrance by 2031).
+- Article 34 is written. It answers the Needham question and the debate over slavery and industrialization, and promises that article 39 covers Ricardo, Mill and Marx in depth. It defines Industrial Revolution, Great Divergence, Nationalism, Gold standard and New imperialism.
+- Facts in article 34 that will need refreshing: Benin Bronze returns (Cambridge, the British Museum's 1963 law).
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
