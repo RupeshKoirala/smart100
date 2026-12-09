@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 20. Tracks 1 and 2 are complete.
+Published: 1 to 21. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 21 to 23 are one-hour surveys that point to Backstory for depth. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
+Next: track 3, American history and culture. 22 and 23 are one-hour surveys that point to Backstory for depth. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -122,6 +122,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 19 that will need refreshing: Pew's religion surveys (the yearly update each autumn and the next Religious Landscape Study), the Supreme Court's pending cases on the Ten Commandments in classrooms, religious preschools and religious charter schools, final 2026 exit polls by religion, and the count and politics of American Catholics under Pope Leo XIV.
 - Article 20 is written. It promises that later articles on history and on race describe segregation and the removal of Native peoples (21 to 24).
 - Facts in article 20 that will need refreshing: Census population estimates for states each December or January, for metropolitan areas each March and for cities each May, forecasts of the 2030 apportionment, the venture capital shares by region each January, the status of Washington and Puerto Rico, and the Colorado River negotiations.
+- Article 21 is written. It ends at 1865 and promises that article 22 explains Reconstruction, carpetbaggers and Jim Crow. It points to Backstory for the Civil War, Native nations, the frontier, cotton, the early railroads and the chartered companies.
+- Facts in article 21 that will need refreshing: the Smithsonian dispute and any further orders, the 1776 Commission, state laws on teaching history, the names of army bases, and the twenty-dollar bill.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
