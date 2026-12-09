@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 26. Tracks 1 and 2 are complete.
+Published: 1 to 27. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 27, 29 and 30 are one-sitting summaries that point to Home Field. 30 should not repeat article 25's golf phrases. 28 (idioms) should not repeat article 19's biblical phrases or article 24's movement phrases. Then tracks 4 to 10 in order.
+Next: track 3, American history and culture. 28 (idioms), then 29 and 30, are one-sitting summaries that point to Home Field. 30 should not repeat article 25's golf phrases. 28 (idioms) should not repeat article 19's biblical phrases or article 24's movement phrases. Then tracks 4 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -134,6 +134,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 25 that will need refreshing: champions each year (Super Bowl in February, NBA and Stanley Cup in June, World Series in October), betting handle and revenue each spring (AGA), the count of betting states, prediction market lawsuits, college revenue-sharing cap and any federal law, NFL and NBA media deals, private equity rules in leagues, and LIV and PGA Tour talks.
 - Article 26 is written. It promises that article 27 covers memes and the social media moments that replaced shared television, and that article 30 returns to golf. Article 28 (idioms) should not repeat its film and Western phrases, and article 87 (media and entertainment) should build on its industry section.
 - Facts in article 26 that will need refreshing: the Oscars each March, the Emmys each September, box office each January, Nielsen's Gauge shares, the Paramount and Warner Bros. combination, late-night shows after The Late Show ended, and union contracts on AI.
+- Article 27 is written. It promises that article 87 explains how money flows in music (already promised by article 7). Article 28 (idioms) should not repeat its music, theater, gaming or internet slang lists.
+- Facts in article 27 that will need refreshing: the Grammys each February, RIAA revenue each March, Pew's social media survey each autumn, the TikTok joint venture, Merriam-Webster's word of the year each December, the Live Nation antitrust case, AI music lawsuits and licenses, and the slang table (it ages within a year).
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
