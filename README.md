@@ -8,13 +8,13 @@ The site is static. There is no server, no account and no tracker. Reading progr
 
 ## Status
 
-27 of 100 published. Articles are added in order.
+28 of 100 published. Articles are added in order.
 
 | Track | Articles | Published |
 |---|---|---|
 | 1. How America is run | 1 to 10 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | 2. The systems you live inside | 11 to 20 | 11 to 20 |
-| 3. American history and culture | 21 to 30 | 21 to 27 |
+| 3. American history and culture | 21 to 30 | 21 to 28 |
 | 4. World history | 31 to 40 | |
 | 5. The world today | 41 to 50 | |
 | 6. Ideas | 51 to 60 | |

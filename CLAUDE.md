@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 27. Tracks 1 and 2 are complete.
+Published: 1 to 28. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 28 (idioms), then 29 and 30, are one-sitting summaries that point to Home Field. 30 should not repeat article 25's golf phrases. 28 (idioms) should not repeat article 19's biblical phrases or article 24's movement phrases. Then tracks 4 to 10 in order.
+Next: track 3, American history and culture. 29 (unwritten rules) and 30 (business leisure) are one-sitting summaries that point to Home Field. 30 should not repeat article 25's golf phrases or article 28's poker-derived jargon beyond a pointer. Then tracks 4 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -136,6 +136,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 26 that will need refreshing: the Oscars each March, the Emmys each September, box office each January, Nielsen's Gauge shares, the Paramount and Warner Bros. combination, late-night shows after The Late Show ended, and union contracts on AI.
 - Article 27 is written. It promises that article 87 explains how money flows in music (already promised by article 7). Article 28 (idioms) should not repeat its music, theater, gaming or internet slang lists.
 - Facts in article 27 that will need refreshing: the Grammys each February, RIAA revenue each March, Pew's social media survey each autumn, the TikTok joint venture, Merriam-Webster's word of the year each December, the Live Nation antitrust case, AI music lawsuits and licenses, and the slang table (it ages within a year).
+- Article 28 is written. It promises that article 30 covers poker and golf vocabulary and that article 60 (Western canon) explains the books behind its literary references. It defines runway, burn rate, moat, unicorn, technical debt and dry powder; later articles on startups and finance should point back.
+- Facts in article 28 that will need refreshing: the startup and AI jargon lists (they date within a year or two), and company language guidelines after the DEI rollback.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
