@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 30. Tracks 1, 2 and 3 are complete.
+Published: 1 to 31. Tracks 1, 2 and 3 are complete.
 
-Next: track 4 (31 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 4 (32 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -142,6 +142,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 29 that will need refreshing: Bankrate's tipping survey each summer, The Knot's wedding study each February, the Farm Bureau's Thanksgiving cost each November, NRF's holiday forecast each October, tipped minimum wage measures, the tips deduction (ends after 2028), and holidays recognized by states and school districts.
 - Article 30 is written. It points to article 90 (big money) for philanthropy and great fortunes, and to Home Field for poker and golf in depth. It defines expected value; later articles on investing should point back.
 - Facts in article 30 that will need refreshing: NGF golf participation each spring, Gallup's drinking survey each August, Epic and Ikon prices each spring, the WSOP each summer, LIV and PGA Tour talks, tariffs on American whiskey, and the craft brewery count.
+- Article 31 is written. It promises that article 32 covers the Byzantine fall of 1453, the Inca and Aztecs, and Indian numerals reaching Europe; that article 40 covers Greek astronomy and science; that article 42 returns to the Thucydides trap; and that article 77 discusses the Bronze Age collapse as a supply chain case.
+- Facts in article 31 that will need refreshing: the Parthenon Marbles talks, the Vesuvius Challenge, and other repatriation cases.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
