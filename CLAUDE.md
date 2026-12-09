@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 28. Tracks 1 and 2 are complete.
+Published: 1 to 29. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 29 (unwritten rules) and 30 (business leisure) are one-sitting summaries that point to Home Field. 30 should not repeat article 25's golf phrases or article 28's poker-derived jargon beyond a pointer. Then tracks 4 to 10 in order.
+Next: track 3, American history and culture. 30 (business leisure) is a one-sitting summary that points to Home Field. It should not repeat article 25's golf phrases or article 28's poker-derived jargon beyond a pointer. Then tracks 4 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -138,6 +138,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 27 that will need refreshing: the Grammys each February, RIAA revenue each March, Pew's social media survey each autumn, the TikTok joint venture, Merriam-Webster's word of the year each December, the Live Nation antitrust case, AI music lawsuits and licenses, and the slang table (it ages within a year).
 - Article 28 is written. It promises that article 30 covers poker and golf vocabulary and that article 60 (Western canon) explains the books behind its literary references. It defines runway, burn rate, moat, unicorn, technical debt and dry powder; later articles on startups and finance should point back.
 - Facts in article 28 that will need refreshing: the startup and AI jargon lists (they date within a year or two), and company language guidelines after the DEI rollback.
+- Article 29 is written. It points to Home Field for the holidays. Article 30 should not repeat its dress codes or business-meal customs.
+- Facts in article 29 that will need refreshing: Bankrate's tipping survey each summer, The Knot's wedding study each February, the Farm Bureau's Thanksgiving cost each November, NRF's holiday forecast each October, tipped minimum wage measures, the tips deduction (ends after 2028), and holidays recognized by states and school districts.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
