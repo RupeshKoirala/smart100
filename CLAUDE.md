@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 21. Tracks 1 and 2 are complete.
+Published: 1 to 22. Tracks 1 and 2 are complete.
 
-Next: track 3, American history and culture. 22 and 23 are one-hour surveys that point to Backstory for depth. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
+Next: track 3, American history and culture. 23 is a one-hour survey that point to Backstory for depth. 24 Race and civil rights carries promises from articles 12, 13, 17 and 20. 25, 26, 27, 29 and 30 are one-sitting summaries that point to Home Field. Then tracks 4 to 10, and tracks 3 to 10 in order.
 
 Notes for later articles, promised by earlier ones:
 
@@ -124,6 +124,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 20 that will need refreshing: Census population estimates for states each December or January, for metropolitan areas each March and for cities each May, forecasts of the 2030 apportionment, the venture capital shares by region each January, the status of Washington and Puerto Rico, and the Colorado River negotiations.
 - Article 21 is written. It ends at 1865 and promises that article 22 explains Reconstruction, carpetbaggers and Jim Crow. It points to Backstory for the Civil War, Native nations, the frontier, cotton, the early railroads and the chartered companies.
 - Facts in article 21 that will need refreshing: the Smithsonian dispute and any further orders, the 1776 Commission, state laws on teaching history, the names of army bases, and the twenty-dollar bill.
+- Article 22 is written. It ends in 1945 and promises that article 23 continues from the Cold War, that article 24 tells how Jim Crow was dismantled, and that article 88 (Silicon Valley history) begins with Terman and the wartime research labs. It points to Backstory for the frontier, the robber barons, mass production, the immigrant waves, Prohibition, the Depression, both world wars and the dollar.
+- Facts in article 22 that will need refreshing: living Second World War veterans (VA projection each year) and the Juneteenth holiday's status.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
