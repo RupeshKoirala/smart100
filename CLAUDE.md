@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 65. Tracks 1 to 6 are complete.
+Published: 1 to 67. Tracks 1 to 6 are complete.
 
-Next: track 7 (66 onward), then tracks 8 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 7 (68 onward), then tracks 8 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -179,6 +179,8 @@ Notes for later articles, promised by earlier ones:
 - Article 63 is written (cells and molecules). It defines the cell, its organelles, ATP, the genome and chromosomes, the central dogma, messenger RNA, the genetic code, ribosomes, amino acids, protein folding, enzymes, gene expression, epigenetics, apoptosis, stem cells and PCR. Its data box points to article 67 for optogenetics (2026 Nobel in medicine to Deisseroth, Hegemann and Nagel). Facts to refresh: the medicine Nobel each October, AlphaFold and protein design.
 - Article 64 is written (genetics and evolution). It defines Natural selection, Evolution, Allele, Dominant, Recessive, Genotype, Phenotype, Heritability, Genetic drift, Sexual selection, Modern synthesis, Speciation, Punctuated equilibrium, Convergent evolution, Kin selection, Intelligent design, Eugenics, Polygenic score, GMO, CRISPR, Base editing, Germline editing, Lipid nanoparticle and mRNA vaccine. Vaccine is left for article 68. Facts to refresh: Gallup on creationism, sequencing costs, Casgevy uptake, mRNA funding politics, embryo screening companies.
 - Article 65 is written (the body and medicine). It defines Homeostasis, Negative feedback, Hypertension, Atherosclerosis, Heart attack, Stroke, Statin, Metabolism, Basal metabolic rate, Body mass index, Hormone, Insulin, Diabetes, Immune system, Inflammation, Antibody, Autoimmune disease, Metastasis, Immunotherapy, Differential diagnosis, Evidence-based medicine, Overdiagnosis, Antibiotic resistance and GLP-1 drug. Articles 81 and 82 should point back. Facts to refresh: CDC life expectancy and causes of death each December, Gallup obesity and GLP-1 use, the Medicare GLP-1 Bridge (through December 2027), GLP-1 prices and pills, Alzheimer's drugs, transplant counts each January, xenotransplant trials.
+- Article 66 is written (nutrition, sleep and exercise). It defines Nutritional epidemiology, Cohort study, Healthy user bias, Meta-analysis, Mendelian randomization, Surrogate endpoint, Energy balance, Macronutrient, Dietary fiber, Glycemic index, Saturated fat, Trans fat, Ultra-processed food, Mediterranean diet, Ketogenic diet, Intermittent fasting, Dietary Guidelines for Americans, Make America Healthy Again, Dietary supplement, Aerobic exercise, Resistance training, VO2 max, Circadian rhythm and Sleep apnea. Article 80 (agriculture) and 86 (retail) should point back. Facts to refresh: the ultra-processed food definition (proposed December 2, 2026) and school meal rule, the 2025 to 2030 Dietary Guidelines, SNAP soda waivers, food dye phase-outs, CDC activity (data brief 555) and sleep (559) figures, Gallup drinking each August.
+- Article 67 is written (neuroscience). It defines Neuron, Glial cell, Myelin, Blood-brain barrier, Action potential, Synapse, Neurotransmitter, Dopamine, Reward prediction error, Central nervous system, Autonomic nervous system, Cerebellum, Cerebral cortex, Prefrontal cortex, Hippocampus, Localization of function, Long-term potentiation, Neuroplasticity, Electroencephalography, Functional MRI, Optogenetics, Connectome, Neurodegenerative disease and Chronic traumatic encephalopathy. It stays with biology and leaves out psychology. Facts to refresh: Neuralink and other implant counts, neural data laws and the MIND Act, psychedelic approvals, BRAIN Initiative funding, connectome milestones, CTE research.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
