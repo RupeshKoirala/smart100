@@ -18,7 +18,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 | 4. World history | 31 to 40 | 31 to 40 |
 | 5. The world today | 41 to 50 | 41 to 50 |
 | 6. Ideas | 51 to 60 | 51 to 60 |
-| 7. Science for generalists | 61 to 70 | Complete |
+| 7. Science for generalists | 61 to 70 | 61 to 70 |
 | 8. The physical stack | 71 to 80 | |
 | 9. Industries and institutions | 81 to 90 | |
 | 10. Culture and craft | 91 to 100 | |
