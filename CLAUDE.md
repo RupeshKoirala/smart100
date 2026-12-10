@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 42. Tracks 1 to 4 are complete.
+Published: 1 to 44. Tracks 1 to 4 are complete.
 
-Next: track 5 (43 onward), then tracks 6 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 5 (45 onward), then tracks 6 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -156,6 +156,9 @@ Notes for later articles, promised by earlier ones:
 - Article 40 is written (science and technology). It defines Heliocentrism, Empiricism, Calculus, Royal Society, Peer review, Periodic table, Thermodynamics, Electromagnetism, Germ theory, Industrial research lab, Theory of relativity, Big science, Big Bang, Plate tectonics, Double helix, Turing machine, AI winter, Multiple discovery and Matthew effect. It leaves Transistor, Moore's law, Natural selection, Quantum mechanics, Vaccine, Nuclear fission and Deep learning undefined for articles 61, 64, 68, 72 and 73 to define. Facts to refresh: the science Nobels each October.
 - Article 41 is written (world map). It defines Purchasing power parity, GDP per capita, Demographic transition, Total fertility rate, Demographic dividend, Dependency ratio, Megacity, Lingua franca, Chokepoint, Levant, Maghreb, Sahel, Caucasus, Sub-Saharan Africa, Global South, Nearshoring and Monsoon. Facts to refresh: world population (Census each July), IMF GDP ranking each April and October, Nepal remittance share, the euro area and ASEAN membership, the Indus treaty and the Nile dam.
 - Article 42 is written (China). It defines Confucianism, Opium Wars, Kuomintang, Long March, Reform and opening, Special economic zone, Politburo Standing Committee, State-owned enterprise, Hukou, Local government financing vehicle, Common prosperity, Involution, Made in China 2025, Great Firewall, One China policy, Taiwan Relations Act, Variable interest entity and Guanxi. Article 47 should build on its Taiwan section and article 73 on its chip section. Facts to refresh: China's GDP each quarter, population each January, the growth target each March, US-China tariffs and the truce (rare-earth controls deferred to January 10, 2027), military purges, the Pentagon report each December, the defense budget each March.
+- Article 43 is written (Europe and the EU). It defines the EU institutions (Commission, European Council, Council of the EU, Parliament, Court of Justice, ECB), Single market, Schengen Area, Euro area, Customs union, Qualified majority voting, Subsidiarity, Brussels effect, Eurozone crisis, Social market economy, Mittelstand, Debt brake, Coalition government and Euroscepticism. Facts to refresh: the ECB rate and Lagarde's successor (she leaves February 7, 2027), euro area growth and inflation, the French budget and the April 2027 presidential election (Le Pen's cassation appeal), Germany's AfD polling and reforms, Britain's prime minister (Andy Burnham since July 2026), Hungary under Magyar, the EU-India trade deal's ratification, Ukraine's loan and accession talks.
+- Article 44 is written (Russia and the post-Soviet world). It defines Kievan Rus, Tsar, Serfdom, Collectivization, Holodomor, Great Terror, KGB, Siloviki, Loans for shares, Belovezha Accords, Near abroad, Color revolutions, Frozen conflict, Euromaidan, Donbas, Minsk agreements, Hybrid warfare, Budapest Memorandum, Oil price cap, Shadow fleet, Wagner Group, CSTO and Eurasian Economic Union. Facts to refresh: the war and the Abu Dhabi talks, the Bank of Russia rate and forecasts, Russian population figures, New START's aftermath, India's Russian oil purchases after the February 2026 deal.
+- Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
