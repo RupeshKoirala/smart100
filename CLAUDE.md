@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 53. Tracks 1 to 5 are complete.
+Published: 1 to 56. Tracks 1 to 5 are complete.
 
-Next: track 6 (54 onward), then tracks 7 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 6 (57 onward), then tracks 7 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -167,6 +167,9 @@ Notes for later articles, promised by earlier ones:
 - Article 51 is written (Western philosophy). It defines Metaphysics, Epistemology, Presocratics, Sophists, Socratic method, Theory of Forms, Allegory of the cave, Teleology, Golden mean, Stoicism, Epicureanism, Skepticism, Scholasticism, Natural law, Occam's razor, Cogito ergo sum, Dualism, Rationalism, Tabula rasa, Problem of induction, Is-ought problem, Existentialism, Pragmatism and Analytic philosophy. Article 58 (mind) should point to its Dualism; article 57 should build on its Hume and Popper. Facts to refresh: the next PhilPapers Survey.
 - Article 52 is written (ethics). It defines Normative ethics, Metaethics, Applied ethics, Divine command theory, Reflective equilibrium, Consequentialism, Utilitarianism, Deontology, Categorical imperative, Prima facie duty, Virtue ethics, Eudaimonia, Contractualism, Golden Rule, Care ethics, Moral realism, Moral relativism, Doctrine of double effect, Moral luck, Informed consent, Bioethics, Speciesism, Effective altruism and AI alignment. Facts to refresh: the DOT value of a statistical life each year, Coefficient Giving's totals, AI safety statements and laws.
 - Article 53 is written (political philosophy). It defines Legitimacy, Mixed constitution, Divine right of kings, Raison d'état, State of nature, Leviathan, Natural rights, Consent of the governed, Right of revolution, General will, Popular sovereignty, Federalist Papers, Tyranny of the majority, Harm principle, Negative liberty, Positive liberty, Value pluralism, Original position, Veil of ignorance, Difference principle, Night-watchman state, Communitarianism, Capabilities approach and Civil disobedience. Facts to refresh: Freedom House each March.
+- Article 54 is written (political ideologies). It defines Ideology, Political spectrum, Horseshoe theory, Overton window, Classical liberalism, Neoliberalism, Third Way, Conservatism, Christian democracy, Fusionism, Neoconservatism, Socialism, Social democracy, Democratic socialism, Communism, Libertarianism, Anarchism, Green politics, National conservatism, Postliberalism, Progressivism, Abundance agenda, Political realignment and Affective polarization. Facts to refresh: Gallup party identification and ideology each January, Mamdani's record in New York, the factions after the 2026 midterms, European populist parties.
+- Article 55 is written (logic and fallacies). It defines Argument, Premise, Deductive reasoning, Validity, Soundness, Syllogism, Propositional logic, Truth table, Predicate logic, Modus ponens, Modus tollens, Affirming the consequent, Necessary condition, Sufficient condition, Inductive reasoning, Abduction, Boolean logic, Incompleteness theorems, Halting problem, Fallacy, Ad hominem, Straw man, False dilemma and Steelmanning. Few facts to refresh.
+- Article 56 is written (game theory). It defines Game theory, Payoff matrix, Zero-sum game, Positive-sum game, Mixed strategy, Prisoner's dilemma, Dominant strategy, Nash equilibrium, Pareto efficiency, Repeated game, Tit for tat, Coordination game, Focal point, Credible commitment, Backward induction, Signaling, Adverse selection, Moral hazard, Principal-agent problem, Goodhart's law, Tragedy of the commons, Mechanism design, Winner's curse and Information cascade. Article 84 (insurance) should point back for adverse selection and moral hazard. Facts to refresh: the economics Nobel each October.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
