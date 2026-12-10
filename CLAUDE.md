@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 56. Tracks 1 to 5 are complete.
+Published: 1 to 58. Tracks 1 to 5 are complete.
 
-Next: track 6 (57 onward), then tracks 7 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 6 (59 onward), then tracks 7 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -170,6 +170,8 @@ Notes for later articles, promised by earlier ones:
 - Article 54 is written (political ideologies). It defines Ideology, Political spectrum, Horseshoe theory, Overton window, Classical liberalism, Neoliberalism, Third Way, Conservatism, Christian democracy, Fusionism, Neoconservatism, Socialism, Social democracy, Democratic socialism, Communism, Libertarianism, Anarchism, Green politics, National conservatism, Postliberalism, Progressivism, Abundance agenda, Political realignment and Affective polarization. Facts to refresh: Gallup party identification and ideology each January, Mamdani's record in New York, the factions after the 2026 midterms, European populist parties.
 - Article 55 is written (logic and fallacies). It defines Argument, Premise, Deductive reasoning, Validity, Soundness, Syllogism, Propositional logic, Truth table, Predicate logic, Modus ponens, Modus tollens, Affirming the consequent, Necessary condition, Sufficient condition, Inductive reasoning, Abduction, Boolean logic, Incompleteness theorems, Halting problem, Fallacy, Ad hominem, Straw man, False dilemma and Steelmanning. Few facts to refresh.
 - Article 56 is written (game theory). It defines Game theory, Payoff matrix, Zero-sum game, Positive-sum game, Mixed strategy, Prisoner's dilemma, Dominant strategy, Nash equilibrium, Pareto efficiency, Repeated game, Tit for tat, Coordination game, Focal point, Credible commitment, Backward induction, Signaling, Adverse selection, Moral hazard, Principal-agent problem, Goodhart's law, Tragedy of the commons, Mechanism design, Winner's curse and Information cascade. Article 84 (insurance) should point back for adverse selection and moral hazard. Facts to refresh: the economics Nobel each October.
+- Article 57 is written (how science works). It defines Hypothesis, Falsifiability, Normal science, Paradigm shift, Preprint, Randomized controlled trial, Control group, A/B test, Placebo, Double-blind, Observational study, Confounding variable, Natural experiment, Null hypothesis, P-value, Confidence interval, Effect size, Absolute risk, Base rate fallacy, Bayes' theorem, Survivorship bias, Regression to the mean, Replication crisis and P-hacking. Article 66 (health evidence) should build on it and point back. Facts to refresh: science budgets each year (NIH, NSF), replication projects.
+- Article 58 is written (mind, consciousness and AI). It defines Mind-body problem, Physicalism, Multiple realizability, Functionalism, Qualia, Hard problem of consciousness, Philosophical zombie, Knowledge argument, Panpsychism, Neural correlates of consciousness, Global workspace theory, Integrated information theory, Determinism, Compatibilism, Turing test, Chinese room, Machine learning, Neural network, Large language model, Scaling laws, Artificial general intelligence, Superintelligence, Brain-computer interface and Moral patient. Articles 67 (neuroscience) and 74 (AI compute) should point back rather than redefine these; Deep learning is still undefined. Facts to refresh: ChatGPT and other usage figures, AI forecasts and surveys, AI welfare and safety policies, state and federal AI law.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
