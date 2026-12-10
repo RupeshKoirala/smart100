@@ -8,7 +8,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 
 ## Status
 
-95 of 100 published. Articles are added in order.
+98 of 100 published. Articles are added in order.
 
 | Track | Articles | Published |
 |---|---|---|
@@ -21,7 +21,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 | 7. Science for generalists | 61 to 70 | 61 to 70 |
 | 8. The physical stack | 71 to 80 | 71 to 80 |
 | 9. Industries and institutions | 81 to 90 | 81 to 90 |
-| 10. Culture and craft | 91 to 100 | 91 to 95 |
+| 10. Culture and craft | 91 to 100 | 91 to 98 |
 
 The full list of titles is in `src/syllabus.js` and on the site's home page.
 
