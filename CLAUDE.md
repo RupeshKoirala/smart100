@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 63. Tracks 1 to 6 are complete.
+Published: 1 to 65. Tracks 1 to 6 are complete.
 
-Next: track 7 (64 onward), then tracks 8 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 7 (66 onward), then tracks 8 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -177,6 +177,8 @@ Notes for later articles, promised by earlier ones:
 - Article 61 is written (physics). It defines Fermi problem, Order of magnitude, Inertia, Force, Momentum, Kinetic energy, Conservation of energy, Power, Kilowatt-hour, Absolute zero, Entropy, Heat pump, Frequency, Electromagnetic spectrum, Voltage, Special relativity, General relativity, Black hole, Quantum mechanics, Uncertainty principle, Quantum entanglement, Standard Model, Superconductor and Qubit. Nuclear fission is left for article 72. Facts to refresh: the physics Nobel each October, quantum computing milestones.
 - Article 62 is written (chemistry). It defines Haber-Bosch process, Isotope, Valence electrons, Covalent bond, Ionic bond, Hydrogen bond, Mole, Chirality, Activation energy, Catalyst, pH, Oxidation, Redox reaction, Organic chemistry, Hydrocarbon, Polymer, Microplastics, Lithium-ion battery, Electrolysis, Alloy, Composite, Montreal Protocol, Critical minerals and PFAS. Articles 72 and 75 should point back for batteries and critical minerals. Facts to refresh: the chemistry Nobel each October, BNEF battery prices each December, the EPA PFAS rule, fluoride bans.
 - Article 63 is written (cells and molecules). It defines the cell, its organelles, ATP, the genome and chromosomes, the central dogma, messenger RNA, the genetic code, ribosomes, amino acids, protein folding, enzymes, gene expression, epigenetics, apoptosis, stem cells and PCR. Its data box points to article 67 for optogenetics (2026 Nobel in medicine to Deisseroth, Hegemann and Nagel). Facts to refresh: the medicine Nobel each October, AlphaFold and protein design.
+- Article 64 is written (genetics and evolution). It defines Natural selection, Evolution, Allele, Dominant, Recessive, Genotype, Phenotype, Heritability, Genetic drift, Sexual selection, Modern synthesis, Speciation, Punctuated equilibrium, Convergent evolution, Kin selection, Intelligent design, Eugenics, Polygenic score, GMO, CRISPR, Base editing, Germline editing, Lipid nanoparticle and mRNA vaccine. Vaccine is left for article 68. Facts to refresh: Gallup on creationism, sequencing costs, Casgevy uptake, mRNA funding politics, embryo screening companies.
+- Article 65 is written (the body and medicine). It defines Homeostasis, Negative feedback, Hypertension, Atherosclerosis, Heart attack, Stroke, Statin, Metabolism, Basal metabolic rate, Body mass index, Hormone, Insulin, Diabetes, Immune system, Inflammation, Antibody, Autoimmune disease, Metastasis, Immunotherapy, Differential diagnosis, Evidence-based medicine, Overdiagnosis, Antibiotic resistance and GLP-1 drug. Articles 81 and 82 should point back. Facts to refresh: CDC life expectancy and causes of death each December, Gallup obesity and GLP-1 use, the Medicare GLP-1 Bridge (through December 2027), GLP-1 prices and pills, Alzheimer's drugs, transplant counts each January, xenotransplant trials.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
