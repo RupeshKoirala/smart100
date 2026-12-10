@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 58. Tracks 1 to 5 are complete.
+Published: 1 to 60. Tracks 1 to 6 are complete.
 
-Next: track 6 (59 onward), then tracks 7 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 7 (61 onward), then tracks 8 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -172,6 +172,8 @@ Notes for later articles, promised by earlier ones:
 - Article 56 is written (game theory). It defines Game theory, Payoff matrix, Zero-sum game, Positive-sum game, Mixed strategy, Prisoner's dilemma, Dominant strategy, Nash equilibrium, Pareto efficiency, Repeated game, Tit for tat, Coordination game, Focal point, Credible commitment, Backward induction, Signaling, Adverse selection, Moral hazard, Principal-agent problem, Goodhart's law, Tragedy of the commons, Mechanism design, Winner's curse and Information cascade. Article 84 (insurance) should point back for adverse selection and moral hazard. Facts to refresh: the economics Nobel each October.
 - Article 57 is written (how science works). It defines Hypothesis, Falsifiability, Normal science, Paradigm shift, Preprint, Randomized controlled trial, Control group, A/B test, Placebo, Double-blind, Observational study, Confounding variable, Natural experiment, Null hypothesis, P-value, Confidence interval, Effect size, Absolute risk, Base rate fallacy, Bayes' theorem, Survivorship bias, Regression to the mean, Replication crisis and P-hacking. Article 66 (health evidence) should build on it and point back. Facts to refresh: science budgets each year (NIH, NSF), replication projects.
 - Article 58 is written (mind, consciousness and AI). It defines Mind-body problem, Physicalism, Multiple realizability, Functionalism, Qualia, Hard problem of consciousness, Philosophical zombie, Knowledge argument, Panpsychism, Neural correlates of consciousness, Global workspace theory, Integrated information theory, Determinism, Compatibilism, Turing test, Chinese room, Machine learning, Neural network, Large language model, Scaling laws, Artificial general intelligence, Superintelligence, Brain-computer interface and Moral patient. Articles 67 (neuroscience) and 74 (AI compute) should point back rather than redefine these; Deep learning is still undefined. Facts to refresh: ChatGPT and other usage figures, AI forecasts and surveys, AI welfare and safety policies, state and federal AI law.
+- Article 59 is written (big history). It defines Big history, Thresholds of complexity, Goldilocks conditions, Radiometric dating, Half-life, Cosmic microwave background, Dark matter, Supernova, Solar nebula, Abiogenesis, RNA world, Last universal common ancestor, Prokaryote, Eukaryote, Great Oxidation Event, Endosymbiosis, Cambrian explosion, Mass extinction, Hominin, Out of Africa, Denisovans, Holocene, Anthropocene and Fermi paradox. Article 70 (space) should point back for dark matter and the Fermi paradox, and article 64 for human evolution. Facts to refresh: new hominin finds, LUCA estimates, the Anthropocene decision.
+- Article 60 is written (Western canon). It defines Western canon, Olympians, Hubris, Epic, Iliad, Odyssey, Chorus, Catharsis, Tragic flaw, Deus ex machina, Aeneid, Metamorphoses, Divine Comedy, Canterbury Tales, Don Quixote, First Folio, Blank verse, Iambic pentameter, Novel, Realism, Modernism, Stream of consciousness, Magical realism and Canon wars. Article 94 (books people assume you have read) should build on it and not repeat it. Facts to refresh: PEN America's school book-ban counts each autumn.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
