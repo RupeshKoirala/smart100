@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 93. Tracks 1 to 9 are complete.
+Published: 1 to 95. Tracks 1 to 9 are complete.
 
-Next: track 10 (94 to 100). 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 10 (96 to 100). 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -208,6 +208,8 @@ Notes for later articles, promised by earlier ones:
 - Article 91 is written (art history and the art market). It defines Iconography, Fresco, Linear perspective, Chiaroscuro, Contrapposto, Gothic, Baroque, Rococo, Neoclassicism, Romanticism, Salon, Impressionism, Post-Impressionism, Cubism, Readymade, Surrealism, Abstract Expressionism, Pop Art, Ukiyo-e, Provenance, Deaccessioning, Primary market, Buyer's premium and Freeport. Facts to refresh: the Art Basel and UBS report each March, the New York auctions each May and November, auction records, the Louvre jewels and trial, restitution cases, the NEA and Smithsonian.
 - Article 92 is written (architecture and cities). It defines Classical orders, Arch, Flying buttress, Beaux-Arts, Skyscraper, Steel frame, Curtain wall, Form follows function, Art Deco, International Style, Bauhaus, Brutalism, Postmodernism, Bilbao effect, Pritzker Architecture Prize, Embodied carbon, Mass timber, Streetcar suburb, Sprawl, Urban renewal, New Urbanism, Floor area ratio, Congestion pricing and Historic preservation. Facts to refresh: the Pritzker each March, the White House ballroom and the National Trust case, Penn Station (groundbreaking 2027), congestion pricing results each January, the Jeddah Tower (2028), the federal architecture order, state zoning reforms.
 - Article 93 is written (classical music and jazz). It defines Pitch, Octave, Scale, Harmony, Counterpoint, Syncopation, Gregorian chant, Polyphony, Fugue, Concerto, Symphony, Sonata form, Opera, Aria, Leitmotif, Atonality, Cost disease, Ragtime, Swing, Bebop, Jazz standard, Modal jazz, Raga and Tala. Facts to refresh: the Met Opera's finances and the Chagall sale, the Kennedy Center's name case and closure, the New York Philharmonic under Dudamel, orchestra strikes and finances.
+- Article 94 is written (books people assume you have read). It builds on article 60 and does not repeat the classics. It defines Atticus Finch, Holden Caulfield, Coming-of-age novel, Big Brother, Newspeak, Doublethink, Memory hole, Allegory, Dystopia, Soma, Catch-22, Slave narrative, Muckraker, Objectivism, Disruptive innovation, Brooks's law, Romantasy, BookTok, Book challenge, Picture book, Memoir, Bestseller list, National Book Award and Big-idea book. Facts to refresh: PEN America's ban counts each autumn (11,982 in 2025-26), BookScan print sales each January (762.4 million in 2025), the NEA reading survey, the National Book Awards each November.
+- Article 95 is written (design). It defines Typography, Typeface, Font, Serif, Sans serif, X-height, Kerning, Leading, RGB, CMYK, Complementary colors, Contrast ratio, Web Content Accessibility Guidelines, Visual hierarchy, White space, Responsive design, Wireframe, Arts and Crafts movement, International Typographic Style, Skeuomorphism, Flat design, Affordance, Design system and Curb cut effect. Facts to refresh: Pantone's color of the year each December (Cloud Dancer for 2026), Figma's results, Apple's design changes, the State Department's font, the ADA web rule deadlines.
 - Articles 38 and 44 were updated in December 2026 for India's agreement to stop buying Russian oil, and 38 for Nepal's March 2026 election.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
