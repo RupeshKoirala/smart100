@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 34. Tracks 1, 2 and 3 are complete.
+Published: 1 to 40. Tracks 1 to 4 are complete.
 
-Next: track 4 (35 onward), then tracks 5 to 10 in order. 35 to 37 overlap Backstory and should point there; 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 5 (41 onward), then tracks 6 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -150,6 +150,10 @@ Notes for later articles, promised by earlier ones:
 - Facts in article 33 that will need refreshing: the Louvre's visitor numbers and its renovation (new entrance by 2031).
 - Article 34 is written. It answers the Needham question and the debate over slavery and industrialization, and promises that article 39 covers Ricardo, Mill and Marx in depth. It defines Industrial Revolution, Great Divergence, Nationalism, Gold standard and New imperialism.
 - Facts in article 34 that will need refreshing: Benin Bronze returns (Cambridge, the British Museum's 1963 law).
+- Articles 35 to 38 are written (World War I and the interwar years, World War II, the Cold War and decolonization, the world since 1991). They point to Backstory for the wars in depth. Article 38 points to article 69 for climate science and to Ground Up and article 72 for solar. Smart100 already defines Lend-Lease, Marshall Plan, Cold War, Containment, NATO, Mutually assured destruction, Domino theory, Cuban Missile Crisis, McCarthyism, Sputnik, Thucydides trap and Dayton Agreement; do not redefine them.
+- Facts in articles 35 to 38 that will need refreshing: living WWII veterans (VA projection each year) and hibakusha (each summer), US troops in Korea, the Ukraine war and any ceasefire, the Gaza toll and ceasefire, the Strait of Hormuz crisis, AI capital spending and venture totals.
+- Article 39 is written (economic ideas). It defines Physiocrats, Laissez-faire, Division of labor, Invisible hand, Comparative advantage, Opportunity cost, Malthusian trap, Classical economists, Labor theory of value, Surplus value, Historical materialism, Marginal revolution, Elasticity, Market failure, Externality, Creative destruction, Aggregate demand, Multiplier, Austrian school, Monetarism, Phillips curve, Rational expectations and Public choice. Article 56 covers game theory and article 53 political philosophy. Facts to refresh: the Fed chair (Kevin Warsh since May 2026) and the economics Nobel each October.
+- Article 40 is written (science and technology). It defines Heliocentrism, Empiricism, Calculus, Royal Society, Peer review, Periodic table, Thermodynamics, Electromagnetism, Germ theory, Industrial research lab, Theory of relativity, Big science, Big Bang, Plate tectonics, Double helix, Turing machine, AI winter, Multiple discovery and Matthew effect. It leaves Transistor, Moore's law, Natural selection, Quantum mechanics, Vaccine, Nuclear fission and Deep learning undefined for articles 61, 64, 68, 72 and 73 to define. Facts to refresh: the science Nobels each October.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.
