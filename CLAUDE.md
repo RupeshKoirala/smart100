@@ -84,9 +84,9 @@ Small and descriptive. One commit per article or batch, plus separate commits fo
 
 ## Progress
 
-Published: 1 to 40. Tracks 1 to 4 are complete.
+Published: 1 to 42. Tracks 1 to 4 are complete.
 
-Next: track 5 (41 onward), then tracks 6 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
+Next: track 5 (43 onward), then tracks 6 to 10 in order. 61, 62, 70 to 77 and 79 overlap Ground Up.
 
 Notes for later articles, promised by earlier ones:
 
@@ -154,6 +154,8 @@ Notes for later articles, promised by earlier ones:
 - Facts in articles 35 to 38 that will need refreshing: living WWII veterans (VA projection each year) and hibakusha (each summer), US troops in Korea, the Ukraine war and any ceasefire, the Gaza toll and ceasefire, the Strait of Hormuz crisis, AI capital spending and venture totals.
 - Article 39 is written (economic ideas). It defines Physiocrats, Laissez-faire, Division of labor, Invisible hand, Comparative advantage, Opportunity cost, Malthusian trap, Classical economists, Labor theory of value, Surplus value, Historical materialism, Marginal revolution, Elasticity, Market failure, Externality, Creative destruction, Aggregate demand, Multiplier, Austrian school, Monetarism, Phillips curve, Rational expectations and Public choice. Article 56 covers game theory and article 53 political philosophy. Facts to refresh: the Fed chair (Kevin Warsh since May 2026) and the economics Nobel each October.
 - Article 40 is written (science and technology). It defines Heliocentrism, Empiricism, Calculus, Royal Society, Peer review, Periodic table, Thermodynamics, Electromagnetism, Germ theory, Industrial research lab, Theory of relativity, Big science, Big Bang, Plate tectonics, Double helix, Turing machine, AI winter, Multiple discovery and Matthew effect. It leaves Transistor, Moore's law, Natural selection, Quantum mechanics, Vaccine, Nuclear fission and Deep learning undefined for articles 61, 64, 68, 72 and 73 to define. Facts to refresh: the science Nobels each October.
+- Article 41 is written (world map). It defines Purchasing power parity, GDP per capita, Demographic transition, Total fertility rate, Demographic dividend, Dependency ratio, Megacity, Lingua franca, Chokepoint, Levant, Maghreb, Sahel, Caucasus, Sub-Saharan Africa, Global South, Nearshoring and Monsoon. Facts to refresh: world population (Census each July), IMF GDP ranking each April and October, Nepal remittance share, the euro area and ASEAN membership, the Indus treaty and the Nile dam.
+- Article 42 is written (China). It defines Confucianism, Opium Wars, Kuomintang, Long March, Reform and opening, Special economic zone, Politburo Standing Committee, State-owned enterprise, Hukou, Local government financing vehicle, Common prosperity, Involution, Made in China 2025, Great Firewall, One China policy, Taiwan Relations Act, Variable interest entity and Guanxi. Article 47 should build on its Taiwan section and article 73 on its chip section. Facts to refresh: China's GDP each quarter, population each January, the growth target each March, US-China tariffs and the truce (rare-earth controls deferred to January 10, 2027), military purges, the Pentagon report each December, the defense budget each March.
 - Article 13 (housing) and article 12 (education) are referred to from article 2.
 - Article 90 (big money) is referred to from article 2 for state pension funds.
 - Facts that will need refreshing: who controls Congress (new Congress sworn in January 2027), the December 11, 2026 funding deadline, the debt limit expected to bind in 2027, the redistricting cases after Louisiana v. Callais.

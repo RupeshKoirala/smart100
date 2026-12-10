@@ -8,7 +8,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 
 ## Status
 
-40 of 100 published. Articles are added in order.
+42 of 100 published. Articles are added in order.
 
 | Track | Articles | Published |
 |---|---|---|
@@ -16,7 +16,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 | 2. The systems you live inside | 11 to 20 | 11 to 20 |
 | 3. American history and culture | 21 to 30 | 21 to 30 |
 | 4. World history | 31 to 40 | 31 to 40 |
-| 5. The world today | 41 to 50 | |
+| 5. The world today | 41 to 50 | 41 to 42 |
 | 6. Ideas | 51 to 60 | |
 | 7. Science for generalists | 61 to 70 | |
 | 8. The physical stack | 71 to 80 | |
