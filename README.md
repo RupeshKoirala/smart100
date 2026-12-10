@@ -8,7 +8,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 
 ## Status
 
-75 of 100 published. Articles are added in order.
+77 of 100 published. Articles are added in order.
 
 | Track | Articles | Published |
 |---|---|---|
@@ -19,7 +19,7 @@ The site is static. There is no server, no account and no tracker. Reading progr
 | 5. The world today | 41 to 50 | 41 to 50 |
 | 6. Ideas | 51 to 60 | 51 to 60 |
 | 7. Science for generalists | 61 to 70 | 61 to 70 |
-| 8. The physical stack | 71 to 80 | 71 to 75 |
+| 8. The physical stack | 71 to 80 | 71 to 77 |
 | 9. Industries and institutions | 81 to 90 | |
 | 10. Culture and craft | 91 to 100 | |
 
